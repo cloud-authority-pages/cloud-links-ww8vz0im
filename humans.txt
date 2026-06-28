@@ -1,0 +1,9 @@
+/* TEAM */
+Company: Gauteng Tablecloth Hire
+Website: https://gautengtableclothhire.co.za/
+Location: Sandton, Gauteng
+
+//* SITE */
+Published: 2026-06-28
+Language: English
+Doctype: HTML5
